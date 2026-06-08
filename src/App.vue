@@ -45,4 +45,7 @@ li {
   color: white;
   font-weight: bold;
 }
+li:hover {
+  background-color: #45a049;
+}
 </style>
